@@ -9,3 +9,4 @@ pandas
 ragas
 sentence-transformers
 gradio
+pythainlp

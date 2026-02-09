@@ -20,6 +20,7 @@ build/
 *.swp
 *.swo
 *~
+AGENTS.md
 
 # OS
 .DS_Store
