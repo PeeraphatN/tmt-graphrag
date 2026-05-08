@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(pkl|bin|pt|safetensors|db|sqlite|ckpt|npz|npy\\)$\")",
+      "Bash(python -c ' *)",
+      "Bash(python -m pip freeze)",
+      "PowerShell(head -5)",
+      "Bash(python -m pip show fastapi uvicorn pythainlp starlette)",
+      "Bash(python3 -m pip show fastapi)",
+      "Bash(pip3 show *)",
+      "Bash(pip show *)",
+      "Bash(find /c/Python314/Lib/site-packages -maxdepth 1 -name \"fastapi*\" -o -name \"uvicorn*\" -o -name \"pythainlp*\" -o -name \"starlette*\" 2>/dev/null | head -20)",
+      "Read(//c/Python314/Lib/site-packages/**)",
+      "Bash(npm run *)",
+      "Bash(echo \"PID: $!\")"
+    ]
+  }
+}
